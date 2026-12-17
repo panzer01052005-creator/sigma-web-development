@@ -1,0 +1,34 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS objects fit and position</title>
+    <style>
+     
+        .container{
+            height: 434px;
+            width: 184px;
+            border: 2px solid black;
+            background-color: aqua;
+            background-image: url("https://imgs.search.brave.com/jHsJGaGhCDrN01Ku-iCLECtpMnl3oAHCq3J9-2nVZms/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA4Lzc2LzA0LzYx/LzM2MF9GXzg3NjA0/NjE1NV9aZ1ZmZ09h/YkFZcGhEdm95OUpB/MFJTQ2JFRjRldVJp/Ti5qcGc");
+        }
+        img{
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+            object-position: left top;
+            
+            object-fit: cover;
+            object-fit: scale-down;
+            object-position: 10px 10px;
+        }
+    </style>
+ </head>
+ <body>
+    <div class = "container">
+        <!-- <img src="https://imgs.search.brave.com/DH0GeU4gxA1vwahLKqejqg39zgiDzt11ZPjyGgVqCqc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzA2Lzc4Lzg4Lzcy/LzM2MF9GXzY3ODg4/NzIyOV9DbjRyd3h6/d1BoRWIyWFhBS0sx/VHgzdXRCUTk0VWc2/aS5qcGc" alt="" style="height: 100%; width: 100%; object-fit: cover; object-position: center;"> -->
+
+    </div>
+ </body>
+ </html>
