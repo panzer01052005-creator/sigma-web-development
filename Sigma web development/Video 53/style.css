@@ -4,10 +4,18 @@
     box-sizing: border-box;
 }
 
+:root {
+    --page-font: "Noto Sans", sans-serif;
+}
+
+html,
+body {
+    font-family: var(--page-font);
+}
+
 body {
     background: #000;
     color: #fff;
-    font-family: var(--page-font, "Helvetica Neue", Helvetica, Arial, sans-serif);
 }
 
 button,
@@ -51,7 +59,6 @@ select {
 .brand {
     color: #e50914;
     text-decoration: none;
-    font-family: Impact, "Arial Black", sans-serif;
     font-size: 41px;
     line-height: 1;
     letter-spacing: 1px;
